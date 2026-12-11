@@ -144,6 +144,13 @@ void Display_fillRoundRect(int16_t x0, int16_t y0, int16_t w, int16_t h, int16_t
 void Display_drawBitmap(int16_t x, int16_t y, uint8_t *bitmap, int16_t w, int16_t h, uint16_t color){
     st7735_handle->instance.drawBitmap(x, y, bitmap, w, h, color);
 }
+
+
+// new header! add to report
+void Display_drawRGBitmap(int16_t x, int16_t y, uint16_t *bitmap, int16_t w, int16_t h){
+    st7735_handle->instance.drawRGBBitmap(x, y, bitmap, w, h);
+}
+
 void Display_drawBitmapBg(int16_t x, int16_t y, uint8_t *bitmap, int16_t w, int16_t h, uint16_t color, uint16_t bg){
     st7735_handle->instance.drawBitmap(x, y, bitmap, w, h, color, bg);
 }
