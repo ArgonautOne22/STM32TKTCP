@@ -11,4 +11,4 @@ Features include:
 - Sample averaging to smooth out oscillations and small changes over time.
 - A platform overall sturdy enough to continue reading input despite disruption by heavy EMI/RF at high frequencies.
 
-This code will be used on the STM32H533 Nucleo Board and the 1.8'' TFT Shield used by the laboratory to narrow down problems with the analog hardware and eventually implement a standalone or built-in device.
+This code is be used on the STM32H533 Nucleo Board and the 1.8'' TFT Shield used by the laboratory to narrow down problems with the analog hardware and eventually implement a standalone or built-in device.
